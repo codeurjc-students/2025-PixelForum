@@ -1,0 +1,28 @@
+# Version control and CI (not needed to build the image)
+**/.git
+**/.gitignore
+.github
+
+# Dependencies and build output (they are rebuilt inside the image)
+**/node_modules
+**/target
+**/dist
+**/.angular
+
+# Generated reports and docs (JaCoCo coverage, OpenAPI HTML, etc.)
+**/coverage
+docs
+
+# IDE and OS files
+**/.idea
+**/.vscode
+**/*.iml
+**/.DS_Store
+
+# Logs and local environment files (avoid leaking secrets into the build context)
+**/*.log
+**/.env
+**/.env.*
+
+# Markdown files (not needed to build)
+**/*.md
